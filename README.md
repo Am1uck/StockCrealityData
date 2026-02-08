@@ -1,2 +1,3 @@
 # StockCrealityData
 collection of creality related research for public consumption/reference
+Most of what is collected here is a mishmash of tips/tricks/reference data that has been gathered for reference. I didn't like all of these items existing in different places / in my head so that is why i created this. If any authors of this work is in this repository and you would not like it to be included in here, please contact me for removal requests. I'm trying to include as much links to authors as possible but as the internet changes constantly, I occasionally upload documents that i downloaded from author's websites for public download.
